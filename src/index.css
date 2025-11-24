@@ -1,0 +1,305 @@
+/* Цвета макета */
+:root {
+  --bg: #f3e5d8;
+  --text: #5f574e;
+  --heading: #2d2d2d;  /* h1 */
+  --accent: #7a3d2b;   /* h2/h3 */
+  --pink: #fff5fa;     /* preparation time bg */
+}
+
+/* Базовая типографика */
+html { font-size: 16px; }
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Outfit", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.65;
+
+  /* Центрируем всю карточку на странице */
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* Контейнер Vite */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: left; /* важно: весь текст по левому краю */
+}
+
+/* Заголовки — Young Serif */
+h1, h2, h3 {
+  font-family: "Young Serif", Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: 0;
+  margin: 0 0 12px;
+}
+h1 {
+  color: var(--heading);
+  font-size: 2.25rem;        /* ≈ 40px */
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+h2 {
+  color: var(--accent);
+  font-size: 1.75rem;       /* ≈ 28px */
+  line-height: 1.25;
+  margin: 2rem 0 0.75rem;
+}
+h3 {
+  color: var(--accent);
+  font-size: 1.25rem;       /* ≈ 20px */
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+}
+
+/* Текст и списки */
+p, li { font-size: 0,10rem; }  /* 16px */
+ul, ol { padding-left: 20px; }
+
+/* Карточка рецепта — уже и с воздухом по бокам */
+.recipe-card {
+  background-color: #fff;
+  border-radius: 16px;
+  max-width: 650px;       /* уже, как ты просила */
+  padding: 24px 36px;     /* ↑↓ = 24px, ←→ = 48px — больше белого по бокам */
+  margin: 0 auto;
+  line-height: 1.65;
+  box-shadow: 0 2px 10px rgba(0,0,0,.05);
+}
+
+/* Фото */
+.recipe-image {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  margin-bottom: 30px;   /* расстояние между фото и контентом */
+}
+
+/* Розовый блок Preparation time */
+.preparation-time {
+  background-color: var(--pink);
+  padding: 20px 30px;
+  border-radius: 10px;
+  margin: 20px 0;
+  text-align: left;      /* перебиваем возможное глобальное центрирование */
+}
+.preparation-time h3 {
+  color: #7a3d2b;
+  font-family: "Outfit", sans-serif;
+  font-weight: 300;       /* ⬅️ немного тоньше (было 600) */
+  font-size: 1.1rem;      /* размер оставляем чуть увеличенным */
+  margin-bottom: 10px;
+  margin-left: 12px;
+  letter-spacing: 0.3px;  /* немного “воздуха” между буквами, как в макете */
+}
+
+
+
+.preparation-time ul {
+  list-style: disc;
+  margin-left: 25px;     /* точки немного правее под заголовком */
+  padding-left: 10px;
+}
+
+.preparation-time li {
+  padding-left: 12px; /* отступ между точкой и текстом */
+}
+
+.ingredients ul {
+  list-style: disc;
+  margin-left: 25px;   /* положение точек */
+  padding-left: 10px;  /* базовый внутренний отступ */
+}
+
+.ingredients li {
+  padding-left: 12px;   /* отступ между точкой и текстом */
+  margin-bottom: 6px;  /* немного расстояния между пунктами */
+}
+
+.instructions ol {
+  counter-reset: step;
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.instructions li {
+  counter-increment: step;
+  position: relative;
+  margin-bottom: 14px;
+  line-height: 1.6;
+  padding-left: 2.2em; /* расстояние от цифры до текста */
+}
+
+.nutrition table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.nutrition td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+/* Левая колонка — немного сдвигаем вправо */
+.nutrition td:first-child {
+  padding-left: 10px;    /* добавляем отступ слева */
+}
+
+/* Правая колонка — жирный текст, как в Instructions */
+.nutrition td:last-child {
+  font-weight: 700;
+  color: #7a3d2b;
+  text-align: right;
+  padding-right: 10px;   /* чтобы не прилипало к краю */
+}
+.nutrition {
+  margin-top: 24px;
+}
+
+.nutrition h2 {
+  color: #7a3d2b;
+  font-family: "Young Serif", serif;
+  font-size: 1.5rem;      /* ⬅️ увеличили, как у Ingredients и Instructions */
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+
+.nutrition p {
+  font-family: "Outfit", sans-serif;
+  color: #5f574e;
+  font-size: 1rem;   /* ⬅️ теперь такой же, как в остальных параграфах */
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+
+
+/* Таблица */
+.nutrition table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+/* Общие ячейки */
+.nutrition td {
+  border-bottom: 1px solid #ddd;
+  padding: 12px 0;
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+/* Левая колонка (названия) */
+.nutrition td:first-child {
+  color: #5f574e;
+  padding-left: 28px; /* ⬅️ добавляем реальный визуальный отступ, как в макете */
+  font-weight: 400;
+}
+
+/* Правая колонка (значения) */
+.nutrition td:last-child {
+  font-weight: 700;
+  color: #7a3d2b;
+  text-align: left; /* ⬅️ теперь выравнивание по левому краю, как в макете */
+  padding-left: 60px; /* создаём точное расстояние между колонками */
+}
+
+
+/* Стиль цифр — обычный, жирный, цвет как у заголовка */
+.instructions li::before {
+  content: counter(step) ".";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 700;        /* просто жирный шрифт */
+  color: #7a3d2b;          /* тот же цвет, что у заголовка "Instructions" */
+  font-family: "Outfit", sans-serif; /* обычный шрифт */
+  font-size: 1rem;         /* размер чуть меньше текста */
+}
+
+
+
+/* Таблица Nutrition */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+
+/* ✅ Для планшетов */
+@media (max-width: 900px) {
+  body {
+    padding: 20px;
+  }
+
+  .recipe-card {
+    padding: 24px;
+    max-width: 90%;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .nutrition td:last-child {
+    padding-left: 40px;
+  }
+}
+
+/* ✅ Для телефонов (до 600px) */
+@media (max-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  .recipe-card {
+    padding: 20px;
+    max-width: 100%;
+    border-radius: 12px;
+  }
+
+  .recipe-image {
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  p, li {
+    font-size: 0.95rem;
+  }
+
+  .preparation-time {
+    padding: 16px;
+  }
+
+  .nutrition td:first-child {
+    padding-left: 12px;
+  }
+
+  .nutrition td:last-child {
+    padding-left: 24px;
+  }
+}
