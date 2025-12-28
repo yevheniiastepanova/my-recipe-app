@@ -1,16 +1,107 @@
-# React + Vite
+# Simple Omelette Recipe — React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and responsive recipe card application built with **React** and **Vite**.
+This project presents a simple omelette recipe with structured content, clear visual hierarchy, and mobile-first design.
 
-Currently, two official plugins are available:
+The main goal of this project was to practice component-based architecture, semantic structure, and modern UI styling.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🌐 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+👉 https://my-recipe-app-cyan.vercel.app/
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📸 Screenshots
+
+### 📱 Mobile View
+![Mobile View](./screenshots/omelette-mobile.png)
+
+### 💻 Desktop View
+![Desktop View](./screenshots/omelette-desktop.png)
+
+---
+
+## ✨ Features
+
+- Clean and minimal recipe card layout
+- Fully responsive design (mobile & desktop)
+- Structured content sections:
+  - Preparation time
+  - Ingredients
+  - Instructions
+- Reusable React component (`RecipeCard`)
+- Custom typography using Google Fonts
+- SEO and social media meta tags
+
+---
+
+## 🧱 Tech Stack
+
+- **React**
+- **JavaScript (ES6+)**
+- **CSS**
+- **Vite**
+- **Google Fonts**
+
+---
+
+## 📱 Responsive Design
+
+The layout is optimized for:
+- Mobile devices
+- Tablets
+- Desktop screens
+
+A mobile-first approach was used to ensure readability and usability across all screen sizes.
+
+---
+
+## 📂 Project Structure
+
+```text
+my-recipe-app/
+├── src/
+│   ├── components/
+│   │   └── RecipeCard.jsx
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── screenshots/
+│   ├── omelette-desktop.png
+│   └── omelette-mobile.png
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+
+
+🚀 Getting Started
+
+
+1️⃣ Install dependencies
+npm install
+
+2️⃣ Run the project locally
+npm run dev
+
+
+🎯 Project Focus
+
+This project focuses on:
+Building reusable UI components with React
+Practicing layout structure and spacing
+Implementing responsive, mobile-first design
+Creating a presentational project suitable for a portfolio
+
+
+
+📜 License
+
+This project is open for educational and portfolio purposes.
